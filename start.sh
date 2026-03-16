@@ -57,4 +57,4 @@ open http://127.0.0.1:8000/
 open http://localhost:3000/
 
 # 9️⃣ Wait for both processes
-wait $DJANGO_PID $NEXT_PID
+wait $DJANGO_PID $NEXT_PIDc
